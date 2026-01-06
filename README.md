@@ -1,6 +1,6 @@
 # Privacy Policy – Privacall
 
-Last updated: 2025-01-25
+Last updated: 2026-01-06
 
 Privacall respects your privacy and is committed to protecting it. This Privacy Policy explains how the application works and how user data is handled.
 
@@ -8,11 +8,11 @@ Privacall respects your privacy and is committed to protecting it. This Privacy 
 
 Privacall does not collect, store, transmit, or share any personal data.
 
-- No user accounts
-- No cloud storage
-- No analytics tracking
-- No contact information is sent outside the device
-- No phone numbers are uploaded or shared
+- No user accounts  
+- No cloud storage  
+- No analytics tracking  
+- No contact information is sent outside the device  
+- No phone numbers are uploaded or shared  
 
 All app functionality operates locally on the user’s device.
 
@@ -32,14 +32,16 @@ These permissions are never used for data collection, storage, or sharing.
 
 Privacall may display advertisements.
 
-A premium version may be available that removes ads and enables additional features.  
-No personal data is collected for advertising purposes.
+Advertisements, when shown, are served in accordance with Google Play policies.  
+Privacall itself does not collect, access, or store any personal data for advertising purposes.
+
+A premium version may be available that removes ads and enables additional features.
 
 ## 4. Third-Party Services
 
-Privacall does not integrate with third-party services that collect personal data.
+Privacall does not integrate with third-party services that collect or process personal data on behalf of the app.
 
-If advertising services are enabled in the future, they will comply with Google Play policies and applicable privacy regulations.
+Any third-party services used (such as advertising or billing provided by the Google Play ecosystem) operate under their own privacy policies and in compliance with Google Play requirements.
 
 ## 5. Data Security
 
@@ -61,3 +63,4 @@ Any changes will be reflected on this page with an updated revision date.
 If you have any questions about this Privacy Policy, you may contact us at:
 
 Email: loophousestudios@gmail.com
+
