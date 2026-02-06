@@ -1,66 +1,73 @@
-# Privacy Policy – Privacall
+Privacy Policy – Privacall
 
 Last updated: 2026-01-06
 
 Privacall respects your privacy and is committed to protecting it. This Privacy Policy explains how the application works and how user data is handled.
 
-## 1. Data Collection
+1. Data Collection
 
-Privacall does not collect, store, transmit, or share any personal data.
+Privacall itself does not collect, store, transmit, or share personal data.
 
-- No user accounts  
-- No cloud storage  
-- No analytics tracking  
-- No contact information is sent outside the device  
-- No phone numbers are uploaded or shared  
+No user accounts
 
-All app functionality operates locally on the user’s device.
+No cloud storage
 
-## 2. Permissions Used
+No analytics tracking by the app
+
+No contact information is uploaded or shared by the app
+
+All call filtering logic runs locally on the device
+
+2. Permissions Used
 
 Privacall requests only the permissions strictly necessary for its core functionality:
 
-- Call Screening / Phone permission  
-  Used to identify and block incoming calls from unknown numbers.
+Call Screening / Phone permission
+Used to identify and block incoming calls from unknown numbers.
 
-- Contacts access  
-  Used solely to determine whether an incoming call belongs to a saved contact, allowing known contacts while blocking unknown callers.
+Contacts access
+Used solely to check whether an incoming call belongs to a saved contact, allowing known contacts while blocking unknown callers.
 
-These permissions are never used for data collection, storage, or sharing.
+These permissions are never used by the app for data collection, profiling, or sharing.
 
-## 3. Ads and In-App Purchases
+3. Ads and In-App Purchases
 
-Privacall may display advertisements.
+Privacall may display advertisements provided by Google AdMob.
 
-Advertisements, when shown, are served in accordance with Google Play policies.  
-Privacall itself does not collect, access, or store any personal data for advertising purposes.
+Privacall itself does not collect or process personal data for advertising purposes.
+Advertising content may be shown based on user consent and applicable privacy regulations.
 
-A premium version may be available that removes ads and enables additional features.
+A premium version may be available that removes ads and unlocks additional features through a one-time purchase.
 
-## 4. Third-Party Services
+4. Third-Party Advertising Services
 
-Privacall does not integrate with third-party services that collect or process personal data on behalf of the app.
+While Privacall does not collect personal data, third-party advertising partners (such as Google AdMob) may process limited device information (such as advertising identifiers, consent signals, or basic device data) for the purpose of serving and measuring ads.
 
-Any third-party services used (such as advertising or billing provided by the Google Play ecosystem) operate under their own privacy policies and in compliance with Google Play requirements.
+These partners operate under their own privacy policies and in compliance with:
 
-## 5. Data Security
+Google Play policies
 
-Since Privacall does not collect or transmit personal data, no personal information is stored or exposed.
+GDPR / TCF regulations
 
-All call blocking logic is processed locally on the device.
+User consent choices managed through Google’s consent framework (UMP)
 
-## 6. Children’s Privacy
+5. Data Security
+
+Privacall does not store or transmit personal user data.
+
+All call blocking and filtering logic is processed locally on the device, reducing exposure and security risks.
+
+6. Children’s Privacy
 
 Privacall is intended for adult users and does not knowingly collect data from children.
 
-## 7. Changes to This Policy
+7. Changes to This Policy
 
-This Privacy Policy may be updated from time to time.  
+This Privacy Policy may be updated from time to time.
 Any changes will be reflected on this page with an updated revision date.
 
-## 8. Contact
+8. Contact
 
 If you have any questions about this Privacy Policy, you may contact us at:
 
 Email: loophousestudios@gmail.com
-
